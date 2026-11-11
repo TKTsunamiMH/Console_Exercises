@@ -1,6 +1,9 @@
 ﻿// Purpose: Use the "Console.WriteLine()" method to train your comprehension of how expressions evaluate and in which order operators have priority.
 
 // Exercise 1
+
+using Console_Exercises;
+
 Console.WriteLine("Hello, World!");
 Console.WriteLine(2 + 4);
 Console.WriteLine("2" + "4");
@@ -62,3 +65,19 @@ Console.WriteLine(myFirstExample);
 Console.WriteLine(myFirstExample + mySecondExample);
 myFirstExample = 7;
 Console.WriteLine(myFirstExample);
+
+Person person = new Person();
+person.SetName("John Doe");
+
+CodeFlow codeFlow = new CodeFlow();
+codeFlow.ExecuteMusicInstrument();
+codeFlow.GetUserNameInput();
+codeFlow.GetUserNameInputArray();
+codeFlow.CheckForGlutenIntolerance();
+codeFlow.CheckTextForSuspiciousLine();
+codeFlow.SignUp();
+codeFlow.SentenceWithAtLeastSevenWords();
+codeFlow.TotalAmount();
+codeFlow.AlternateWordCase();
+codeFlow.LongWordIndicator();
+codeFlow.RepeatWordsByLength();

@@ -3,9 +3,9 @@ namespace Console_Exercises;
 public class Person
 {
     public string Name { get; private set; }
-
+    
     private int _age;
-    public int Age => _age;
+    public int GetAge => _age;
     
     public string Email { get; private set; }
     public string Adress { get; private set; }
