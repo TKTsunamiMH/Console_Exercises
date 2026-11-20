@@ -81,3 +81,21 @@ codeFlow.TotalAmount();
 codeFlow.AlternateWordCase();
 codeFlow.LongWordIndicator();
 codeFlow.RepeatWordsByLength();
+
+// Person_Inherit athlete = new Athlete();
+// Console.WriteLine(athlete is Athlete);
+// (athlete as Athlete).Sport = "Running";
+// (athlete as Athlete).InitializeAthlete(
+//     "Saros Danyr", 36, true, false, true
+// );
+
+Athlete athlete = new Athlete();
+Console.WriteLine(athlete is Athlete);
+athlete.Sport = "Running";
+athlete.InitializeAthlete(
+    "Saros Danyr", 36, true, false, true
+);
+
+athlete.Jump();
+athlete.Climb();
+athlete.Walk();
