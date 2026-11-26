@@ -99,3 +99,19 @@ athlete.InitializeAthlete(
 athlete.Jump();
 athlete.Climb();
 athlete.Walk();
+
+// Exception Exercise
+ExceptionsExercise exceptionsExercise = new ExceptionsExercise();
+List<int> numbers = exceptionsExercise.ParseNumbers("1,2,three,4,five");
+Console.WriteLine(string.Join(", ", numbers));
+
+WordsFile file = exceptionsExercise.ReadWordsFile("words.txt");
+Console.WriteLine(file.Message);
+
+if (file.Success)
+{
+    foreach (string word in file.Words)
+    {
+        Console.WriteLine(word);
+    }
+}
